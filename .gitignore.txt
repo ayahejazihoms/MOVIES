@@ -1,0 +1,31 @@
+# Django
+*.log
+*.pot
+*.pyc
+pycache/
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+pycache/
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
